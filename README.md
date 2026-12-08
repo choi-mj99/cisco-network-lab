@@ -106,7 +106,3 @@ Cisco Packet Tracer를 활용하여 약 300명 규모의 기업 환경을 가정
 - OSPF 동적 라우팅 구성
 - NAT 구성
 - 네트워크 장비 및 회선 이중화 구성
-
----
-
-**참고:** 현재 저장소에 포함된 `packet-tracer/enterprise-network-lab.pkt` 파일은 정상적인 Packet Tracer 프로젝트 파일인지 확인이 필요합니다. 실행 가능한 원본 파일을 재저장한 뒤 교체할 예정입니다.
